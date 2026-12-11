@@ -1,0 +1,9 @@
+rat
+exploration/**/*.pdf
+exploration/**/*.png
+exploration/**/*.csv
+exploration/bin/
+exploration/story/
+__pycache__/
+hardware/build/
+exploration/**/*.gif
