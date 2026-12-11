@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <time.h>
 #include "ratbrain.h"
 
 void thinking(void) {
@@ -18,6 +19,7 @@ void thinking(void) {
 }
 
 int main(void) {
+    srand(time(NULL));
     while(1) {thinking();}
     return 0;
 }
