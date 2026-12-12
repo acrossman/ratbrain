@@ -7,3 +7,8 @@ exploration/story/
 __pycache__/
 hardware/build/
 exploration/**/*.gif
+hardware/vivado/*
+!hardware/vivado/build.tcl
+!hardware/vivado/sim.tcl
+!hardware/vivado/constraints.xdc
+!hardware/vivado/README.md
